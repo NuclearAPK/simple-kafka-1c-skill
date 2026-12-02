@@ -6,6 +6,8 @@ param(
     [string]$Ref
 )
 $ErrorActionPreference = 'Stop'
+# git writes UTF-8; without this PowerShell decodes its output with the OEM code page.
+[Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
 $refs = Join-Path $PSScriptRoot '..\skills\simple-kafka-1c\references'
 
 $files = 'connection', 'exceptionHandling', 'connection-errors', 'producer', 'consumer',
