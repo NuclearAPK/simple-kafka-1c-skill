@@ -1,0 +1,11 @@
+{
+  "name": "simple-kafka-1c",
+  "owner": { "name": "Vadim Fominykh", "url": "https://github.com/NuclearAPK" },
+  "plugins": [
+    {
+      "name": "simple-kafka-1c",
+      "source": "./",
+      "description": "Справочник и правила для кода 1С с внешней компонентой SimpleKafka1C (Apache Kafka)."
+    }
+  ]
+}

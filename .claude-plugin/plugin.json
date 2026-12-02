@@ -1,0 +1,10 @@
+{
+  "name": "simple-kafka-1c",
+  "version": "1.0.0",
+  "description": "Skill for writing 1C:Enterprise (BSL) code with the SimpleKafka1C add-in: Apache Kafka producer, consumer, transactions, Admin API, ACL, Avro, Protobuf, Schema Registry.",
+  "author": { "name": "Vadim Fominykh", "url": "https://github.com/NuclearAPK" },
+  "homepage": "https://github.com/NuclearAPK/simple-kafka-1c-skill",
+  "repository": "https://github.com/NuclearAPK/simple-kafka-1c-skill",
+  "license": "Apache-2.0",
+  "keywords": ["1c", "1c-enterprise", "bsl", "kafka", "librdkafka", "skill"]
+}
