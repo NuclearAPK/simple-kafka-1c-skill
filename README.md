@@ -41,7 +41,7 @@
 git clone https://github.com/NuclearAPK/simple-kafka-1c-skill
 cd simple-kafka-1c-skill
 ./scripts/install.ps1 -Target all            # или claude,codex,opencode,dsh
-./scripts/install.ps1 -Target codex -Project C:\path	oc-project   # в проект
+./scripts/install.ps1 -Target codex -Project C:\path\to\1c-project   # в проект
 ```
 
 ```sh
