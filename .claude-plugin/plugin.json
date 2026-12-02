@@ -1,7 +1,7 @@
 {
   "name": "simple-kafka-1c",
-  "version": "1.0.1",
-  "description": "Skill for writing 1C:Enterprise (BSL) code with the SimpleKafka1C add-in: Apache Kafka producer, consumer, transactions, Admin API, ACL, Avro, Protobuf, Schema Registry.",
+  "version": "1.1.0",
+  "description": "Agent skill (Claude Code, Codex, OpenCode, DSH) for writing 1C:Enterprise (BSL) code with the SimpleKafka1C add-in: Apache Kafka producer, consumer, transactions, Admin API, ACL, Avro, Protobuf, Schema Registry.",
   "author": { "name": "Vadim Fominykh", "url": "https://github.com/NuclearAPK" },
   "homepage": "https://github.com/NuclearAPK/simple-kafka-1c-skill",
   "repository": "https://github.com/NuclearAPK/simple-kafka-1c-skill",

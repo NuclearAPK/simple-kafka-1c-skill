@@ -20,9 +20,18 @@ if not match:
     errors.append("SKILL.md: no YAML frontmatter")
 else:
     front = match.group(1)
+    try:
+        import yaml  # strict parsers (Codex, OpenCode) reject what Claude Code tolerates
+        meta = yaml.safe_load(front)
+        if not isinstance(meta, dict) or not meta.get("name") or not meta.get("description"):
+            errors.append("SKILL.md: frontmatter must have name and description")
+    except ImportError:
+        print("WARN PyYAML not installed, strict YAML check skipped")
+    except Exception as exc:
+        errors.append(f"SKILL.md: invalid YAML frontmatter: {exc}")
     if not re.search(r"^name: simple-kafka-1c$", front, re.M):
         errors.append("SKILL.md: name must be simple-kafka-1c")
-    desc = re.search(r"^description: (.+)$", front, re.M)
+    desc = re.search(r"^description: \"?(.+?)\"?$", front, re.M)
     if not desc or len(desc.group(1)) > 1024:
         errors.append("SKILL.md: description missing or longer than 1024 chars")
 

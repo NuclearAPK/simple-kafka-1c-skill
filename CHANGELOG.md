@@ -3,6 +3,20 @@
 Формат — [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/),
 версии — [Semantic Versioning](https://semver.org/lang/ru/).
 
+## [1.1.0] - 2026-12-02
+
+### Добавлено
+
+- Поддержка Codex, OpenCode и DeepSeek Harness (DSH): скрипты `scripts/install.ps1` и
+  `scripts/install.sh` ставят скилл в папки скиллов этих агентов и Claude Code, для пользователя
+  или для проекта; раздел установки в README.
+- `scripts/validate.py` проверяет frontmatter строгим парсером YAML (если установлен PyYAML).
+
+### Исправлено
+
+- Codex не загружал скилл: описание во frontmatter содержало `: ` без кавычек
+  (`invalid YAML: mapping values are not allowed`). Описание взято в кавычки.
+
 ## [1.0.1] - 2026-12-02
 
 ### Исправлено
@@ -23,5 +37,6 @@
 - Плагин и маркетплейс Claude Code.
 - Тестовые задачи `tests/evals.json`, скрипт синхронизации справочника, скрипт проверки `scripts/validate.py`.
 
+[1.1.0]: https://github.com/NuclearAPK/simple-kafka-1c-skill/releases/tag/v1.1.0
 [1.0.1]: https://github.com/NuclearAPK/simple-kafka-1c-skill/releases/tag/v1.0.1
 [1.0.0]: https://github.com/NuclearAPK/simple-kafka-1c-skill/releases/tag/v1.0.0
